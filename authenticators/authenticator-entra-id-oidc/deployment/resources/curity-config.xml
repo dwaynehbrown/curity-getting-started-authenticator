@@ -60,15 +60,12 @@
         <authentication-service xmlns="https://curity.se/ns/conf/profile/authentication">
           <authenticators>
             <authenticator>
-              <id>example</id>
-              <example xmlns="https://curity.se/ns/ext-conf/example">
-                <account-manager>
-                  <id>default-account-manager</id>
-                </account-manager>
-                <credential-manager>
-                  <id>default-credential-manager</id>
-                </credential-manager>
-              </example>
+              <id>entra-id</id>
+              <entra-id-oidc xmlns="https://curity.se/ns/ext-conf/entra-id-oidc">
+                <client-id>YOUR_CLIENT_ID</client-id>
+                <client-secret>YOUR_CLIENT_SECRET</client-secret>
+                <tenant-id>YOUR_TENANT_ID</tenant-id>
+              </entra-id-oidc>
             </authenticator>
           </authenticators>
           <protocols>
