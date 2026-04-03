@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/dwayne/Documents/GitHub/curity-getting-started-authenticator config --get-all remote.origin.url)",
+      "Bash(git -C /Users/dwayne/Documents/GitHub/curity-getting-started-authenticator config --get-all remote.upstream.url)",
+      "Bash(git checkout:*)",
+      "Bash(chmod +x /Users/dwayne/Documents/GitHub/curity-getting-started-authenticator/new-authenticator.sh)"
+    ]
+  }
+}
